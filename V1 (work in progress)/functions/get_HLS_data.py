@@ -236,7 +236,7 @@ def get_data(
                     except Exception as error:
 
                         if attempt < 2:
-                            wait_time = 10 * (attempt + 1)
+                            wait_time = 30 * (attempt + 1)
                             print(f"  Waiting {wait_time}s before retry...")
                             time.sleep(wait_time)
                         else:
